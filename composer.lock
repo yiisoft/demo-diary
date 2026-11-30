@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7e6430628815fda33b04a06f660a6f6b",
+    "content-hash": "4f8ce39ca8b83f12cad2ab25863f553a",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -3531,21 +3531,20 @@
         },
         {
             "name": "yiisoft/di",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/di.git",
-                "reference": "09545283f29b6311805eca870bf01d2603704c63"
+                "reference": "8ff31c61238cc17f047ef0f7aebf22f184910ad9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/di/zipball/09545283f29b6311805eca870bf01d2603704c63",
-                "reference": "09545283f29b6311805eca870bf01d2603704c63",
+                "url": "https://api.github.com/repos/yiisoft/di/zipball/8ff31c61238cc17f047ef0f7aebf22f184910ad9",
+                "reference": "8ff31c61238cc17f047ef0f7aebf22f184910ad9",
                 "shasum": ""
             },
             "require": {
-                "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.1 || ^2.0",
                 "yiisoft/definitions": "^3.0",
                 "yiisoft/friendly-exception": "^1.1.0"
@@ -3555,11 +3554,13 @@
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
+                "friendsofphp/php-cs-fixer": "^3.92.5",
                 "league/container": "^5.1.0",
-                "maglnet/composer-require-checker": "^4.7.1",
                 "phpbench/phpbench": "^1.4.1",
+                "phpstan/phpstan": "^2.3.7",
                 "phpunit/phpunit": "^10.5.46",
-                "rector/rector": "^2.0.17",
+                "rector/rector": "^2.8.5",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24",
                 "yiisoft/injector": "^1.2.1",
                 "yiisoft/test-support": "^3.1"
@@ -3614,7 +3615,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-01T11:55:03+00:00"
+            "time": "2026-11-22T08:28:56+00:00"
         },
         {
             "name": "yiisoft/error-handler",
@@ -4074,35 +4075,31 @@
         },
         {
             "name": "yiisoft/friendly-exception",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/friendly-exception.git",
-                "reference": "c6c36fd60a0b4f1514882d2ce8395f54352ec967"
+                "reference": "1e84518023195e8bf1916f1e0023fe1928879127"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/friendly-exception/zipball/c6c36fd60a0b4f1514882d2ce8395f54352ec967",
-                "reference": "c6c36fd60a0b4f1514882d2ce8395f54352ec967",
+                "url": "https://api.github.com/repos/yiisoft/friendly-exception/zipball/1e84518023195e8bf1916f1e0023fe1928879127",
+                "reference": "1e84518023195e8bf1916f1e0023fe1928879127",
                 "shasum": ""
             },
             "require": {
-                "php": "7.4.* || 8.0 - 8.5"
+                "php": "7.4.* || 8.0 - 8.6"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^3.8 || ^4.3",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^9.6.22",
-                "spatie/phpunit-watcher": "^1.23.6"
+                "rector/rector": "^2.8",
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.1"
             },
             "type": "library",
-            "extra": {
-                "bamarni-bin": {
-                    "bin-links": true,
-                    "forward-command": true,
-                    "target-directory": "tools"
-                }
-            },
             "autoload": {
                 "psr-4": {
                     "Yiisoft\\FriendlyException\\": "src"
@@ -4138,7 +4135,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-11-28T14:51:44+00:00"
+            "time": "2026-11-24T11:25:10+00:00"
         },
         {
             "name": "yiisoft/html",
