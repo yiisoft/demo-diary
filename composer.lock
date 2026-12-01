@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "beaef7298f7aef865bac76b74f7bcb0d",
+    "content-hash": "bcf44415fe96a5ef726da3279ccf1c1f",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -3849,28 +3849,30 @@
         },
         {
             "name": "yiisoft/files",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/files.git",
-                "reference": "465650fd9e4295669f42ab7e9fec2386700540a7"
+                "reference": "6d1bd963afe514ec8be6e090e021659870bd2830"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/files/zipball/465650fd9e4295669f42ab7e9fec2386700540a7",
-                "reference": "465650fd9e4295669f42ab7e9fec2386700540a7",
+                "url": "https://api.github.com/repos/yiisoft/files/zipball/6d1bd963afe514ec8be6e090e021659870bd2830",
+                "reference": "6d1bd963afe514ec8be6e090e021659870bd2830",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5",
+                "php": "8.0 - 8.6",
                 "yiisoft/strings": "^2.0"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
+                "bamarni/composer-bin-plugin": "^1.9.1",
                 "ext-zlib": "*",
-                "maglnet/composer-require-checker": "^4.4",
+                "friendsofphp/php-cs-fixer": "^3.66",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^9.6.22",
                 "rector/rector": "^2.0.10",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.23.6"
             },
             "type": "library",
@@ -3913,7 +3915,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-01T06:30:27+00:00"
+            "time": "2026-10-30T07:44:19+00:00"
         },
         {
             "name": "yiisoft/form",
@@ -4415,26 +4417,28 @@
         },
         {
             "name": "yiisoft/i18n",
-            "version": "1.2.2",
+            "version": "1.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/i18n.git",
-                "reference": "028fbcee0ea772dab150d0a8f40344a32e639d3f"
+                "reference": "ca5709128c1c4de51aa3496fb568a762e428b37a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/i18n/zipball/028fbcee0ea772dab150d0a8f40344a32e639d3f",
-                "reference": "028fbcee0ea772dab150d0a8f40344a32e639d3f",
+                "url": "https://api.github.com/repos/yiisoft/i18n/zipball/ca5709128c1c4de51aa3496fb568a762e428b37a",
+                "reference": "ca5709128c1c4de51aa3496fb568a762e428b37a",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5"
+                "php": "8.0 - 8.6"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^4.4",
+                "friendsofphp/php-cs-fixer": "^3.66",
+                "phpstan/phpstan": "^2.1.32",
                 "phpunit/phpunit": "^9.6.22",
                 "rector/rector": "^2.0.10",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.23.6"
             },
             "type": "library",
@@ -4478,7 +4482,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-11-29T15:57:19+00:00"
+            "time": "2026-11-22T15:52:11+00:00"
         },
         {
             "name": "yiisoft/injector",
@@ -4975,27 +4979,30 @@
         },
         {
             "name": "yiisoft/network-utilities",
-            "version": "1.2.1",
+            "version": "1.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/network-utilities.git",
-                "reference": "5efc2e4a2e92acaa01c13fcc0cbc9cc3cd633b37"
+                "reference": "adaf89e14e1447bfde74a35072e136138f28d61d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/network-utilities/zipball/5efc2e4a2e92acaa01c13fcc0cbc9cc3cd633b37",
-                "reference": "5efc2e4a2e92acaa01c13fcc0cbc9cc3cd633b37",
+                "url": "https://api.github.com/repos/yiisoft/network-utilities/zipball/adaf89e14e1447bfde74a35072e136138f28d61d",
+                "reference": "adaf89e14e1447bfde74a35072e136138f28d61d",
                 "shasum": ""
             },
             "require": {
-                "php": "7.4.* || 8.0 - 8.5"
+                "php": "7.4.* || 8.0 - 8.6"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^3.8 || ^4.4",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.3.6",
                 "phpunit/phpunit": "^9.6.22",
-                "rector/rector": "^2.0.10",
-                "spatie/phpunit-watcher": "^1.23.6"
+                "rector/rector": "^2.8.5",
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.1"
             },
             "type": "library",
             "extra": {
@@ -5040,7 +5047,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-11-28T08:12:08+00:00"
+            "time": "2026-11-22T13:32:20+00:00"
         },
         {
             "name": "yiisoft/psr-emitter",
@@ -5906,30 +5913,33 @@
         },
         {
             "name": "yiisoft/translator",
-            "version": "3.2.1",
+            "version": "3.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/translator.git",
-                "reference": "62c64c9009a570597cc31dd42ff951d74049a60b"
+                "reference": "3febfebd24ffc6be5f089767e97bfefae5035275"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/translator/zipball/62c64c9009a570597cc31dd42ff951d74049a60b",
-                "reference": "62c64c9009a570597cc31dd42ff951d74049a60b",
+                "url": "https://api.github.com/repos/yiisoft/translator/zipball/3febfebd24ffc6be5f089767e97bfefae5035275",
+                "reference": "3febfebd24ffc6be5f089767e97bfefae5035275",
                 "shasum": ""
             },
             "require": {
-                "php": "8.0 - 8.5",
+                "php": "8.0 - 8.6",
                 "psr/event-dispatcher": "1.0.0",
                 "yiisoft/files": "^1.0 || ^2.0",
                 "yiisoft/i18n": "^1.0"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^4.4",
+                "bamarni/composer-bin-plugin": "^1.9.1",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "phpstan/phpstan": "^2.1.14",
                 "phpunit/phpunit": "^9.6.29",
                 "rector/rector": "^2.1.7",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.23.6",
+                "yiisoft/code-style": "^1.0",
                 "yiisoft/di": "^1.2.1"
             },
             "suggest": {
@@ -5986,7 +5996,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-06T05:18:44+00:00"
+            "time": "2026-11-22T17:12:23+00:00"
         },
         {
             "name": "yiisoft/user",
@@ -6074,16 +6084,16 @@
         },
         {
             "name": "yiisoft/validator",
-            "version": "2.6.1",
+            "version": "2.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/validator.git",
-                "reference": "fb5547cfa4a94eeda25c4e28be1bb42e93b1b2a1"
+                "reference": "1194837d426c2c4fa038ba3f339eaaaae5612198"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/validator/zipball/fb5547cfa4a94eeda25c4e28be1bb42e93b1b2a1",
-                "reference": "fb5547cfa4a94eeda25c4e28be1bb42e93b1b2a1",
+                "url": "https://api.github.com/repos/yiisoft/validator/zipball/1194837d426c2c4fa038ba3f339eaaaae5612198",
+                "reference": "1194837d426c2c4fa038ba3f339eaaaae5612198",
                 "shasum": ""
             },
             "require": {
@@ -6165,7 +6175,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-09-22T16:35:06+00:00"
+            "time": "2026-11-23T14:31:41+00:00"
         },
         {
             "name": "yiisoft/var-dumper",

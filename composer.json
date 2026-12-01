@@ -91,7 +91,7 @@
         "yiisoft/session": "^3.0.3",
         "yiisoft/strings": "^2.8",
         "yiisoft/user": "^2.3.2",
-        "yiisoft/validator": "^2.6.0",
+        "yiisoft/validator": "^2.6.2",
         "yiisoft/view": "^12.2.4",
         "yiisoft/widget": "^2.2.2",
         "yiisoft/yii-console": "^2.4.2",
