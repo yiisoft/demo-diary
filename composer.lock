@@ -2961,30 +2961,33 @@
         },
         {
             "name": "yiisoft/data",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/data.git",
-                "reference": "12c4127fa6c2cd2c144212f841e01ab95c5a7796"
+                "reference": "0db410a03c98a0ed38b260dbfeffffe451679faf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/data/zipball/12c4127fa6c2cd2c144212f841e01ab95c5a7796",
-                "reference": "12c4127fa6c2cd2c144212f841e01ab95c5a7796",
+                "url": "https://api.github.com/repos/yiisoft/data/zipball/0db410a03c98a0ed38b260dbfeffffe451679faf",
+                "reference": "0db410a03c98a0ed38b260dbfeffffe451679faf",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "yiisoft/arrays": "^3.0"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
-                "friendsofphp/php-cs-fixer": "^3.91.3",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "ext-ctype": "*",
+                "friendsofphp/php-cs-fixer": "^3.95.27",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^10.5.60",
-                "rector/rector": "^2.2.14",
-                "spatie/phpunit-watcher": "^1.24"
+                "rector/rector": "^2.7.0",
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.24",
+                "yiisoft/code-style": "^1.1"
             },
             "type": "library",
             "extra": {
@@ -3031,7 +3034,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-13T15:25:47+00:00"
+            "time": "2026-11-28T08:17:57+00:00"
         },
         {
             "name": "yiisoft/data-db",
