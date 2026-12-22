@@ -3111,21 +3111,21 @@
         },
         {
             "name": "yiisoft/data-response",
-            "version": "2.2.0",
+            "version": "2.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/data-response.git",
-                "reference": "6b8c7a94fe6908baea5a933b187c5dcb1af2a0b8"
+                "reference": "c4f7e55e3c3baf3874f34736422d2167651ae802"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/data-response/zipball/6b8c7a94fe6908baea5a933b187c5dcb1af2a0b8",
-                "reference": "6b8c7a94fe6908baea5a933b187c5dcb1af2a0b8",
+                "url": "https://api.github.com/repos/yiisoft/data-response/zipball/c4f7e55e3c3baf3874f34736422d2167651ae802",
+                "reference": "c4f7e55e3c3baf3874f34736422d2167651ae802",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/http-factory": "^1.0",
                 "psr/http-message": "^1.0 || ^2.0",
                 "psr/http-server-handler": "^1.0",
@@ -3135,23 +3135,18 @@
                 "yiisoft/strings": "^2.0"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.9.1",
                 "friendsofphp/php-cs-fixer": "^3.92.5",
                 "httpsoft/http-message": "^1.1.6",
+                "infection/infection": "^0.29.8 || ^0.35.8",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.52",
                 "rector/rector": "^2.1.4",
-                "roave/infection-static-analysis-plugin": "^1.35",
-                "vimeo/psalm": "^5.26.1 || ^6.8.0",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "yiisoft/di": "^1.4",
                 "yiisoft/test-support": "^3.2"
             },
             "type": "library",
             "extra": {
-                "bamarni-bin": {
-                    "bin-links": true,
-                    "forward-command": true,
-                    "target-directory": "tools"
-                },
                 "config-plugin": {
                     "di-web": "di-web.php",
                     "params": "params.php"
@@ -3194,7 +3189,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-02-23T08:36:46+00:00"
+            "time": "2026-12-15T09:48:53+00:00"
         },
         {
             "name": "yiisoft/db",
