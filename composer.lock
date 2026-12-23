@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f31557176925d28c87b1bdc92144f514",
+    "content-hash": "394dc55ec81259cf3fd272d2aee8eec0",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -2478,20 +2478,20 @@
         },
         {
             "name": "yiisoft/auth",
-            "version": "3.3.1",
+            "version": "3.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/auth.git",
-                "reference": "c2f6bbc991ff800e0038fe60b69d08e89b5248d5"
+                "reference": "ad3412695791d317f58054590cb90863672b1862"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/auth/zipball/c2f6bbc991ff800e0038fe60b69d08e89b5248d5",
-                "reference": "c2f6bbc991ff800e0038fe60b69d08e89b5248d5",
+                "url": "https://api.github.com/repos/yiisoft/auth/zipball/ad3412695791d317f58054590cb90863672b1862",
+                "reference": "ad3412695791d317f58054590cb90863672b1862",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/http-factory": "^1.0",
                 "psr/http-message": "^1.0 || ^2.0",
                 "psr/http-server-handler": "^1.0",
@@ -2501,14 +2501,14 @@
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.92.5",
+                "infection/infection": "^0.29.8 || ^0.35.8",
                 "jetbrains/phpstorm-attributes": "^1.2",
                 "nyholm/psr7": "^1.8.2",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.60",
                 "rector/rector": "^2.3.0",
-                "roave/infection-static-analysis-plugin": "^1.35",
                 "shipmonk/composer-dependency-analyser": "^1.8.4",
                 "spatie/phpunit-watcher": "^1.24.4",
-                "vimeo/psalm": "^5.26.1 || ^6.16.1",
                 "yiisoft/yii-debug": "dev-master"
             },
             "type": "library",
@@ -2553,7 +2553,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-08-11T09:46:21+00:00"
+            "time": "2026-12-15T17:45:43+00:00"
         },
         {
             "name": "yiisoft/cache",
