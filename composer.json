@@ -55,7 +55,7 @@
         "symfony/console": "^8.2.2",
         "vlucas/phpdotenv": "^5.8.1",
         "yiisoft/active-record": "^1.1.0",
-        "yiisoft/aliases": "^3.1.1",
+        "yiisoft/aliases": "^3.1.2",
         "yiisoft/assets": "^5.1.2",
         "yiisoft/auth": "^3.3.2",
         "yiisoft/cache-file": "^3.2",
