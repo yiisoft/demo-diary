@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "218e70002df20e3e8b24c35e226a7dc9",
+    "content-hash": "f2f6b5bec56b9222613fdaa8eefb7656",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -2243,27 +2243,29 @@
         },
         {
             "name": "yiisoft/aliases",
-            "version": "3.1.1",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/aliases.git",
-                "reference": "6f876dbf899f604fd3aefa3b3fd37e2ff2549ead"
+                "reference": "e6dadac7c4e54d3dd4e6be7c21fea6272d0d9482"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/aliases/zipball/6f876dbf899f604fd3aefa3b3fd37e2ff2549ead",
-                "reference": "6f876dbf899f604fd3aefa3b3fd37e2ff2549ead",
+                "url": "https://api.github.com/repos/yiisoft/aliases/zipball/e6dadac7c4e54d3dd4e6be7c21fea6272d0d9482",
+                "reference": "e6dadac7c4e54d3dd4e6be7c21fea6272d0d9482",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5"
+                "php": "8.1 - 8.6"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "friendsofphp/php-cs-fixer": "^3.92.4",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.48",
                 "psr/container": "^2.0.2",
                 "rector/rector": "^2.1.2",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24.0",
                 "yiisoft/definitions": "^3.4",
                 "yiisoft/di": "^1.4",
@@ -2316,7 +2318,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-04T12:53:43+00:00"
+            "time": "2026-12-16T07:31:20+00:00"
         },
         {
             "name": "yiisoft/arrays",
