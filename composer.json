@@ -59,7 +59,7 @@
         "yiisoft/assets": "^5.1.2",
         "yiisoft/auth": "^3.3.2",
         "yiisoft/cache-file": "^3.2",
-        "yiisoft/config": "^1.6.2",
+        "yiisoft/config": "^1.6.3",
         "yiisoft/csrf": "^2.2.3",
         "yiisoft/data": "^2",
         "yiisoft/data-db": "^1",
