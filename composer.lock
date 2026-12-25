@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "25ab5643784545958e5afa5d251c7a80",
+    "content-hash": "ab116e534029e083a57e7dafc0e6e804",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -5363,21 +5363,21 @@
         },
         {
             "name": "yiisoft/request-body-parser",
-            "version": "1.2.1",
+            "version": "1.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/request-body-parser.git",
-                "reference": "923c67596b05aa98dc0ed911737c6ab18da7459f"
+                "reference": "0126a92b89b7b95b437a7811b3147548a9e23679"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/request-body-parser/zipball/923c67596b05aa98dc0ed911737c6ab18da7459f",
-                "reference": "923c67596b05aa98dc0ed911737c6ab18da7459f",
+                "url": "https://api.github.com/repos/yiisoft/request-body-parser/zipball/0126a92b89b7b95b437a7811b3147548a9e23679",
+                "reference": "0126a92b89b7b95b437a7811b3147548a9e23679",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.0 || ^2.0",
                 "psr/http-factory": "^1.1",
                 "psr/http-message": "^1.0 || ^2.0",
@@ -5387,13 +5387,15 @@
                 "yiisoft/http": "^1.2"
             },
             "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.95",
                 "httpsoft/http-message": "^1.1.6",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "infection/infection": "^0.29.8 || ^0.35.8",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.55",
                 "rector/rector": "^2.1",
-                "roave/infection-static-analysis-plugin": "^1.35",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24",
-                "vimeo/psalm": "^5.26.1 || ^6.13.1",
+                "yiisoft/code-style": "^1.1",
                 "yiisoft/test-support": "^3.0.2"
             },
             "type": "library",
@@ -5432,7 +5434,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2025-12-21T05:24:00+00:00"
+            "time": "2026-12-17T14:03:57+00:00"
         },
         {
             "name": "yiisoft/request-provider",
