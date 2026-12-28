@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e3488aa9be6b12b1f8e3dbcc9094083e",
+    "content-hash": "fc9ad439ea54b7cfc20e92d1743dda12",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -4994,16 +4994,16 @@
         },
         {
             "name": "yiisoft/network-utilities",
-            "version": "1.2.2",
+            "version": "1.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/network-utilities.git",
-                "reference": "adaf89e14e1447bfde74a35072e136138f28d61d"
+                "reference": "2f4e6d2198a4af9c88b038cf7c7602071df10579"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/network-utilities/zipball/adaf89e14e1447bfde74a35072e136138f28d61d",
-                "reference": "adaf89e14e1447bfde74a35072e136138f28d61d",
+                "url": "https://api.github.com/repos/yiisoft/network-utilities/zipball/2f4e6d2198a4af9c88b038cf7c7602071df10579",
+                "reference": "2f4e6d2198a4af9c88b038cf7c7602071df10579",
                 "shasum": ""
             },
             "require": {
@@ -5062,7 +5062,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-11-22T13:32:20+00:00"
+            "time": "2026-12-04T08:14:16+00:00"
         },
         {
             "name": "yiisoft/psr-emitter",
@@ -6103,21 +6103,21 @@
         },
         {
             "name": "yiisoft/validator",
-            "version": "2.6.2",
+            "version": "2.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/validator.git",
-                "reference": "1194837d426c2c4fa038ba3f339eaaaae5612198"
+                "reference": "e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/validator/zipball/1194837d426c2c4fa038ba3f339eaaaae5612198",
-                "reference": "1194837d426c2c4fa038ba3f339eaaaae5612198",
+                "url": "https://api.github.com/repos/yiisoft/validator/zipball/e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a",
+                "reference": "e3bb2c0928c84fd09d4e06984dfe57e9fbd69f9a",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "psr/container": "^1.0 || ^2.0",
                 "psr/http-message": "^1.0 || ^2.0",
                 "yiisoft/arrays": "^2.1 || ^3.0",
@@ -6132,6 +6132,7 @@
                 "guzzlehttp/psr7": "^2.13",
                 "jetbrains/phpstorm-attributes": "^1.2",
                 "phpbench/phpbench": "^1.4.1",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.46",
                 "rector/rector": "^2.6.6",
                 "shipmonk/composer-dependency-analyser": "^1.8",
@@ -6194,7 +6195,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-11-23T14:31:41+00:00"
+            "time": "2026-12-19T08:56:04+00:00"
         },
         {
             "name": "yiisoft/var-dumper",
