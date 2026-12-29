@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ba7a3a90072b52eb32eb2740ebbc8584",
+    "content-hash": "1d7e5a4ed4fdaa34d059da77992ef749",
     "packages": [
         {
             "name": "alexkart/curl-builder",
@@ -3932,32 +3932,31 @@
         },
         {
             "name": "yiisoft/form",
-            "version": "1.5.2",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/form.git",
-                "reference": "b33b34007ffea2fb412922c9980420c74f93b171"
+                "reference": "13e6ff07094be93901775642095ce1130894a07d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/form/zipball/b33b34007ffea2fb412922c9980420c74f93b171",
-                "reference": "b33b34007ffea2fb412922c9980420c74f93b171",
+                "url": "https://api.github.com/repos/yiisoft/form/zipball/13e6ff07094be93901775642095ce1130894a07d",
+                "reference": "13e6ff07094be93901775642095ce1130894a07d",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5",
-                "yiisoft/friendly-exception": "^1.0",
-                "yiisoft/html": "^3.13 || ^4.0",
+                "php": "8.1 - 8.6",
+                "yiisoft/html": "^4.2",
                 "yiisoft/widget": "^2.2"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8.3",
                 "friendsofphp/php-cs-fixer": "^3.92",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.45",
                 "rector/rector": "^2.0.10",
-                "spatie/phpunit-watcher": "^1.24",
-                "vimeo/psalm": "^5.26.1 || ^6.9.4"
+                "shipmonk/composer-dependency-analyser": "^1.8",
+                "spatie/phpunit-watcher": "^1.24"
             },
             "type": "library",
             "extra": {
@@ -4007,7 +4006,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-03-20T07:38:31+00:00"
+            "time": "2026-12-22T09:29:51+00:00"
         },
         {
             "name": "yiisoft/form-model",

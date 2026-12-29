@@ -70,7 +70,7 @@
         "yiisoft/definitions": "^3.4.2",
         "yiisoft/di": "^1.5.0",
         "yiisoft/error-handler": "^4.3.3",
-        "yiisoft/form": "^1.5.2",
+        "yiisoft/form": "^1.6.0",
         "yiisoft/form-model": "^1.1.1",
         "yiisoft/html": "^4.3",
         "yiisoft/http": "^1.3",
